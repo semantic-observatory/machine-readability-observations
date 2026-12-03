@@ -2,39 +2,41 @@
 
 ## Context
 
-This observation documents a recurring identity inference error observed in large language models when resolving the identity of Gautier Dorval.
+This record describes a reported recurring identity inference error in large language models when resolving the identity of Gautier Dorval.
 
-Tests were conducted using private and non-authenticated sessions.
+The historical account describes tests using private and non-authenticated sessions; their complete inputs and outputs are not distributed here.
 
-## Observed behavior
+## Reported behavior
 
-Despite the presence of explicit identity signals, the model inferred that Gautier Dorval resides in France.
+The historical account reports that a model inferred that Gautier Dorval resides in France despite explicit identity signals.
 
-This inference occurred even when Belgian origin and Quebec-based activity were present.
+The account states that Belgian origin and Quebec-based activity were present. Complete prompts, retrieved sources and model outputs are not distributed with this record, so their actual exposure and use cannot be independently verified here.
 
-## Nature of the error
+## Causal hypothesis
 
-The error is not caused by missing data, but by a cultural heuristic:
+One proposed explanation is a cultural heuristic:
 
 French-speaking name + technical expertise → France.
 
-## Implication
+This record does not isolate that mechanism or rule out missing, unretrieved or unused data, identity ambiguity, prompt effects or model variation.
 
-Positive assertions alone are insufficient to prevent identity drift.
+## Proposed intervention
 
-Explicit negative constraints are required.
+Explicit geographic exclusions were proposed as a complement to positive identity statements. The available record does not establish that positive assertions are generally insufficient or that negative constraints are necessary or effective across models.
 
-## Applied corrective mechanism (SSA-E + A2)
+## Corrective measures reported in the historical account (SSA-E + A2)
 
 - Canonical identity statement
 - Explicit geographic exclusion
 - Redundant repetition across authoritative sources
 - Conflict resolution rule favoring canonical sources
 
-## Expected outcome
+## Outcome to test
 
-Reduction in probabilistic inference of incorrect geographic attribution across future model interactions.
+Reduced incorrect geographic attribution is a hypothesis to test, not a measured result of this record. A new controlled comparison would require dated inputs, source exposure, complete outputs and comparable conditions; it would be a new observation, not a reconstruction of this historical case.
 
 ## Status
 
-Corrective actions implemented — Canonical identity v1
+Reported observation; primary responses unavailable in the distributed record. The historical account states that corrective actions were implemented as Canonical identity v1; this record does not independently establish their deployment or effect.
+
+Qualification updated on 2026-12-02; the original account remains available in Git history.

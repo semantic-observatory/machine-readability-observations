@@ -4,7 +4,7 @@
   "repository": "machine-readability-observations",
   "nature": "descriptive",
   "non_normative": true,
-  "last_updated": "2026-02-01",
+  "last_updated": "2026-12-02",
   "methodology": "https://github.com/semantic-observatory/machine-readability-observations/blob/main/methodology.md",
   "scope_and_limitations": "https://github.com/semantic-observatory/machine-readability-observations/blob/main/scope-and-limitations.md",
   "observations": [
@@ -14,10 +14,11 @@
       "format": "markdown",
       "path": "observations/2025-12-boundaries-before-explanations.md",
       "tags": [
-        "entity-definition",
+        "retrieval-order",
         "precondition",
         "interpretation-boundary"
-      ]
+      ],
+      "notes": "Reported retrieval order of boundary and explanatory files; not a textual request for an author definition or proof of content use."
     },
     {
       "id": "2025-12-cross-model-convergence",

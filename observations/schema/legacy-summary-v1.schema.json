@@ -1,0 +1,33 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Machine Readability Observation: legacy-summary-v1",
+  "description": "The historical January 2026 summary format. Validation does not authenticate observations or supply missing primary evidence.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "test_date", "days_since_site_launch", "days_since_github_launch", "agents",
+    "questions", "key_findings", "critical_negations_to_reinforce",
+    "examples_of_hallucinations", "next_test_recommended_on"
+  ],
+  "properties": {
+    "test_date": {"type": "string", "format": "date"},
+    "days_since_site_launch": {"type": "integer", "minimum": 0},
+    "days_since_github_launch": {"type": "integer", "minimum": 0},
+    "agents": {"type": "array", "items": {"type": "string"}},
+    "questions": {"type": "array", "items": {"type": "string"}},
+    "key_findings": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["fast_crystallization", "acronym_drift_detected", "economic_inference_detected", "geo_identity_drift_detected"],
+      "properties": {
+        "fast_crystallization": {"type": "boolean"},
+        "acronym_drift_detected": {"type": "array", "items": {"type": "string"}},
+        "economic_inference_detected": {"type": "boolean"},
+        "geo_identity_drift_detected": {"type": "boolean"}
+      }
+    },
+    "critical_negations_to_reinforce": {"type": "array", "items": {"type": "string"}},
+    "examples_of_hallucinations": {"type": "array", "items": {"type": "string"}},
+    "next_test_recommended_on": {"type": "string", "format": "date"}
+  }
+}

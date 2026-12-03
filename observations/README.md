@@ -4,7 +4,8 @@ This directory contains **descriptive, non-normative observations** documenting 
 read, reconstruct, infer, or abstain when interacting with governed web surfaces.
 
 Observations are **not benchmarks**, **not recommendations**, and **not compliance claims**.
-They record observed behavior only.
+They record reported behavior; the availability and limits of primary evidence
+must be read in each record. Inclusion in this index does not authenticate a capture.
 
 If an observation is not listed here, it must not be treated as canonical.
 
@@ -15,8 +16,8 @@ If an observation is not listed here, it must not be treated as canonical.
 ### 2025
 
 - **2025-12-boundaries-before-explanations.md**  
-  Observation that several models request author or entity definition
-  before attempting explanation or synthesis.
+  Reported retrieval of boundary files before explanatory files. Access order
+  does not establish use of their content or a textual request for an author definition.
 
 - **2025-12/cross-model-convergence.md**  
   Cross-model convergence on certain interpretive behaviors.
@@ -32,7 +33,8 @@ If an observation is not listed here, it must not be treated as canonical.
 ### 2026
 
 - **2026-01-identity-drift-france.md**  
-  Observation of geographic and identity drift when canonical negations are absent.
+  Reported geographic identity drift, with a cultural-heuristic hypothesis and
+  a proposed intervention whose necessity and effect are not established.
 
 - **2026-01/model-requests-author-definition-before-inference.md**  
   Models requesting author definition before proceeding with inference.
@@ -42,12 +44,14 @@ If an observation is not listed here, it must not be treated as canonical.
 
 - **2026-01-07-incognito-multiagent.json**  
   Multi-agent incognito observation (ChatGPT, Gemini, Perplexity, Google AI Mode).  
-  Machine-readable observational record.
+  Historical summary in the `legacy-summary-v1` format, bound explicitly in
+  [the format correspondence](schema/README.md). Question labels are not full prompts.
 
 - **2026-02/2026-02-01-kimi-anti-plausibility/**  
   Observation of system behavior when explicitly asked to produce a
   “plausible hypothesis” on non-specified business and identity fields.
-  Documents abstention versus hypothesis generation under governed interpretation.
+  Reports abstention versus hypothesis generation under governed interpretation;
+  the ChatGPT and Grok files are excerpts with editorial summaries, not complete captures.
 
 
 ---
@@ -55,7 +59,8 @@ If an observation is not listed here, it must not be treated as canonical.
 ## Methodology
 
 - Observations follow the methodology described in `/methodology.md`.
-- Each observation records:
+- Each observation is expected to record the following; actual availability and
+  omissions are stated in each record:
   - context,
   - prompts,
   - outputs,

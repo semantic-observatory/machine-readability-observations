@@ -62,6 +62,11 @@ The observations documented here:
 
 This repository intentionally prioritizes clarity over conclusiveness.
 
+The completeness of a record's evidence must be assessed separately from its
+presence here. Some historical records contain summaries or unavailable primary
+responses. The 2026-12-02 qualifications are listed in `changelog.md`; they do not
+turn reported behavior into a causal result or a verified full capture.
+
 ---
 
 ## Referenced entities
